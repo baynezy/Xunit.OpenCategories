@@ -20,6 +20,19 @@
         <PackageReference Include="xunit.core" Version="2.9.3" />
     </ItemGroup>
 
+    <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+        <ProjectReference Include="..\Xunit.OpenCategories.Analyzers\Xunit.OpenCategories.Analyzers.csproj"
+                          OutputItemType="Analyzer"
+                          ReferenceOutputAssembly="false"
+                          PrivateAssets="all" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="..\Xunit.OpenCategories.Analyzers\bin\$(Configuration)\netstandard2.0\Xunit.OpenCategories.Analyzers.dll"
+              Pack="true"
+              PackagePath="analyzers/dotnet/cs" />
+    </ItemGroup>
+
     <ItemGroup>
         <None Include="README.md" Pack="true" PackagePath="/"/>
     </ItemGroup>
