@@ -13,4 +13,9 @@
         <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.12.0" PrivateAssets="all" />
     </ItemGroup>
 
+    <ItemGroup>
+        <Compile Include="../Xunit.OpenCategories.Analyzers.Shared/CategoryAttributeAnalyzerBase.cs"
+                 Link="CategoryAttributeAnalyzerBase.cs" />
+    </ItemGroup>
+
 </Project>
